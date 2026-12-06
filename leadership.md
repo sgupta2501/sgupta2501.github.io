@@ -2,7 +2,7 @@
 layout: default
 title: Leadership
 permalink: /leadership/
-description: Positions of responsibility across FMS Delhi and Shiv Nadar University (SNU).
+description: Positions of responsibility across FMS Delhi, Shiv Nadar University (SNU) and Sardar Patel Vidyalaya.
 ---
 
 <p class="eyebrow">Leadership</p>
@@ -55,7 +55,7 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Univers
       <img src="{{ '/assets/img/logos/fms.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="FMS Delhi logo">
       <span class="entry-title">
         <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-        Member, Aarohan (Music Society)
+        Member &amp; Sr. Club Head, Aarohan (Music Society)
       </span>
     </div>
   </div>
@@ -96,7 +96,7 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Univers
       <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar University (SNU) logo">
       <span class="entry-title">
         <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
-        Data Science Lead, Google Developer Student Club (GDSC)
+        Data Science Lead, Google Developer Group (GDG)
       </span>
     </div>
   </div>
@@ -138,9 +138,25 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Univers
   </div>
   <p class="entry-org">Shiv Nadar University (SNU)</p>
   <ul>
-    <li>Mentored <strong>500+</strong> school students on Artificial Intelligence alongside faculty advisor Dr. Pooja Malik.</li>
+    <li>Mentored <strong>500+</strong> school students on Artificial Intelligence alongside faculty advisor Dr. Pooja Singh (Malik).</li>
   </ul>
   <div class="tag-row"><span class="tag">Mentorship</span> <span class="tag">AI</span></div>
+</div>
+
+<h2>School</h2>
+
+<div class="entry">
+  <div class="entry-header">
+    <div class="entry-header-with-badge">
+      <img src="{{ '/assets/img/logos/spv.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Sardar Patel Vidyalaya logo">
+      <span class="entry-title">
+        <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+        Class Representative, Class XII
+      </span>
+    </div>
+  </div>
+  <p class="entry-org">Sardar Patel Vidyalaya, New Delhi</p>
+  <div class="tag-row"><span class="tag">Class Representative</span></div>
 </div>
 
 <h2>Community</h2>
@@ -159,13 +175,13 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Univers
 
   <p>Bharat Soka Gakkai (BSG) is the Indian affiliate of Soka Gakkai International (SGI), a global grassroots organization with <strong>12 million</strong> members across <strong>192</strong> countries, dedicated to promoting the values of happiness and respect for all through activities under the pillars of peace, culture, education, and sustainability. At the heart of everything BSG does is encouraging individuals to lead lives for the betterment of society — "Soka" itself meaning "value creation."</p>
 
-  <p>I joined BSG in secondary school — a commitment I have carried across school, university, and now my professional life for nearly two decades. Over this journey I have progressed through three levels of BSG's study examinations — Entrance, Introductory, and Intermediate — reflecting a deepening engagement with the philosophy and practice, not just membership.</p>
+  <p>I have been a member of BSG since July 2005 — a commitment I have carried across school, university, and now my professional life for more than two decades. Over this journey I have progressed through three levels of BSG's study examinations — Entrance, Introductory, and Intermediate — reflecting a deepening engagement with the philosophy and practice, not just membership.</p>
 
   <span class="case-study-label">Leadership Progression</span>
   <p>My leadership journey within BSG spans almost a decade. It began with being groomed as part of the first Hosu-Kai leadership batch — a foundational experience that shaped how I think about mentorship, responsibility, and community building. From there I served as Block Chief before taking on my current role as District Chief, responsible for guiding and supporting members across my district community.</p>
 
   <span class="case-study-label">Culture &amp; Music</span>
-  <p>Alongside the leadership track, I have contributed to BSG's cultural mission through national-level performances and as a musician with the New Age Symphony group — a role I have held since the group's inauguration. Music, for me, has always been inseparable from the broader BSG spirit of using culture as a vehicle for human connection and positive change.</p>
+  <p>Alongside the leadership track, I have contributed to BSG's cultural mission through national-level performances and as a musician with the New Age Symphony group — a role I have held since the group's inauguration in 2019. Music, for me, has always been inseparable from the broader BSG spirit of using culture as a vehicle for human connection and positive change.</p>
 
   <p class="detail-note">BSG is the organization where I first understood what consistent, long-term commitment to something larger than yourself actually feels like — and that has quietly shaped how I approach leadership everywhere else.</p>
 

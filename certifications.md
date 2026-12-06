@@ -10,7 +10,6 @@ description: Recent certifications, plus product, analytics, and AI/tooling skil
 <p class="lede">What I've been formalizing lately, and what I work with day to day.</p>
 
 <h2>Recent Certifications</h2>
-<p class="lede" style="margin-bottom:1.5rem;">Credential links are placeholders — add yours in the comment below each entry when you have them.</p>
 
 <div class="entry">
   <div class="entry-header">

@@ -87,7 +87,7 @@ description: National and campus case competitions across FMS Delhi and Shiv Nad
   <div class="entry-header">
     <span class="entry-title">HCL–SNU Gaming Ideathon (Hackathon)</span>
   </div>
-  <p class="entry-org">National Finalist — Team Fantastic-9, 1/4 out of <strong>50+</strong> teams</p>
+  <p class="entry-org">National Finalist — 4-member team, from <strong>50+</strong> teams</p>
   <div class="tag-row">
     <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M5 4H3v2a4 4 0 0 0 4 4M19 4h2v2a4 4 0 0 1-4 4"/></svg>Case Competition</span>
   </div>
@@ -99,7 +99,7 @@ description: National and campus case competitions across FMS Delhi and Shiv Nad
   <div class="entry-header">
     <span class="entry-title">Bain-a-thon</span>
   </div>
-  <p class="entry-org">Winner — 1 of <strong>4</strong> finalists from <strong>25+</strong> teams &middot; Bain Capability Network</p>
+  <p class="entry-org">Winner — 1 of <strong>4</strong> finalists from <strong>25+</strong> teams &middot; Bain &amp; Co.</p>
   <div class="tag-row">
     <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M5 4H3v2a4 4 0 0 0 4 4M19 4h2v2a4 4 0 0 1-4 4"/></svg>Case Competition</span>
   </div>

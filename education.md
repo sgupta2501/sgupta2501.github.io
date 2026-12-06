@@ -14,13 +14,13 @@ description: MBA at FMS Delhi and B.Tech Computer Science at Shiv Nadar Universi
 
   <div class="timeline-item is-up">
     <div class="timeline-card">
-      <img src="{{ '/assets/img/logos/spv.png' | relative_url }}" class="org-badge badge-img" alt="Sardar Patel Vidyalaya logo">
-      <span class="entry-title">Class XII, CBSE</span>
-      <span class="entry-org">Sardar Patel Vidyalaya</span>
+      <img src="{{ '/assets/img/logos/fms.png' | relative_url }}" class="org-badge badge-img" alt="FMS Delhi logo">
+      <span class="entry-title">Master of Business Administration</span>
+      <span class="entry-org">FMS, University of Delhi</span>
     </div>
     <div class="timeline-node">
       <span class="timeline-dot"></span>
-      <span class="timeline-pill">2018-2019</span>
+      <span class="timeline-pill">2023-2025</span>
     </div>
   </div>
 
@@ -38,13 +38,13 @@ description: MBA at FMS Delhi and B.Tech Computer Science at Shiv Nadar Universi
 
   <div class="timeline-item is-up">
     <div class="timeline-card">
-      <img src="{{ '/assets/img/logos/fms.png' | relative_url }}" class="org-badge badge-img" alt="FMS Delhi logo">
-      <span class="entry-title">Master of Business Administration</span>
-      <span class="entry-org">FMS, University of Delhi</span>
+      <img src="{{ '/assets/img/logos/spv.png' | relative_url }}" class="org-badge badge-img" alt="Sardar Patel Vidyalaya logo">
+      <span class="entry-title">Class XII, CBSE</span>
+      <span class="entry-org">Sardar Patel Vidyalaya</span>
     </div>
     <div class="timeline-node">
       <span class="timeline-dot"></span>
-      <span class="timeline-pill">2023-2025</span>
+      <span class="timeline-pill">2018-2019</span>
     </div>
   </div>
  </div>
@@ -81,7 +81,7 @@ description: MBA at FMS Delhi and B.Tech Computer Science at Shiv Nadar Universi
     <p>Lean Six Sigma Green Belt — 3-day workshop conducted by KPMG &amp; FMS Delhi.</p>
 
     <span class="case-study-label">Positions of Responsibility</span>
-    <p>Led <strong>4</strong> concurrent roles — Associate Member of Sports Society (<strong>15+</strong> events, <strong>5+</strong> B-schools, ₹<strong>1.5L</strong> corpus); Executive Member of Light Art Design Club (<strong>40+</strong> creatives, <strong>7</strong> merchandise items, <strong>100+</strong> slides for NAAC accreditation); Member of Aarohan Music Society (Fiesta '25 flagship events); Class Representative for the MBFS course.</p>
+    <p>Led <strong>4</strong> concurrent roles — Associate Member of Sports Society (<strong>15+</strong> events, <strong>5+</strong> B-schools, ₹<strong>1.5L</strong> corpus); Executive Member of Light Art Design Club (<strong>40+</strong> creatives, <strong>7</strong> merchandise items, <strong>100+</strong> slides for NAAC accreditation); Member &amp; Sr. Club Head of Aarohan Music Society (Fiesta '25 flagship events); Class Representative for the MBFS course.</p>
 
     <span class="case-study-label">Sports</span>
     <p>Badminton Team Member, FMS Delhi; Basketball 1st Runner-Up and Overall Winner at Tin Enarxi FMS.</p>
@@ -105,10 +105,10 @@ description: MBA at FMS Delhi and B.Tech Computer Science at Shiv Nadar Universi
     </ul>
 
     <span class="case-study-label">Competitions &amp; Research</span>
-    <p>National Finalist at the HCL–SNU Gaming Ideathon (Hackathon) — final round of <strong>9</strong> from <strong>50+</strong> teams — with a real-time cricket analytics MVP; research on MOOCs, scientometrics and community detection, presented in Japan and published as a book chapter and journal articles — see <a href="{{ '/research-experience/' | relative_url }}">Research Experience</a> and <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
+    <p>National Finalist at the HCL–SNU Gaming Ideathon (Hackathon) — National Finalist (4-member team) from <strong>50+</strong> teams — with a real-time cricket analytics MVP; research on MOOCs, scientometrics and community detection, presented in Japan and published as a book chapter and journal articles — see <a href="{{ '/research-experience/' | relative_url }}">Research Experience &amp; Projects</a> and <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
 
     <span class="case-study-label">Positions of Responsibility</span>
-    <p>Led <strong>3</strong> concurrent roles — Data Science Lead at Google GDSC (restructured <strong>12</strong>-member mentoring team, improved workshop engagement, created project opportunities); Content Head for Annual Labyrinth at BREEZE Fest (led <strong>14+</strong> member team, responsible for riddles and QR non-disclosure); Mentor at Young Thinkers Forum (mentored <strong>500+</strong> school students on AI alongside Prof. Dr. Pooja Malik).</p>
+    <p>Led <strong>3</strong> concurrent roles — Data Science Lead at Google Developer Group (restructured <strong>12</strong>-member mentoring team, improved workshop engagement, created project opportunities); Content Head for Annual Labyrinth at BREEZE Fest (led <strong>14+</strong> member team, responsible for riddles and QR non-disclosure); Mentor at Young Thinkers Forum (mentored <strong>500+</strong> school students on AI alongside faculty advisor Dr. Pooja Singh (Malik)).</p>
 
     <span class="case-study-label">Projects</span>
     <p>Technical builds spanning product, ML and systems — including the SNU Resource Allocation MVP (↓<strong>70%</strong> booking TAT, ↓<strong>40%</strong> admin effort), telecom churn prediction, parallelized DNA motif search and an AES encryption system — see <a href="{{ '/projects/' | relative_url }}">Technical Projects</a>.</p>

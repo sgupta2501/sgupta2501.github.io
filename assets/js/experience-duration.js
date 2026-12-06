@@ -7,7 +7,7 @@
   var roles = [
     { start: '2021-05-01', end: '2021-08-31', months: 2 },   // ICGEB — corrected: actually June–Aug, ~2mo
     { start: '2022-05-01', end: '2022-07-31', months: 2 },   // Dell Technologies — corrected: actually ~2mo
-    { start: '2023-01-01', end: '2023-06-30' },   // Bain Capability Network
+    { start: '2023-01-01', end: '2023-06-30' },   // Bain & Co.
     { start: '2024-04-01', end: '2024-05-31' },   // Hindustan Unilever
     { start: '2025-05-01', end: null }            // Hero FinCorp — null end = present
   ];

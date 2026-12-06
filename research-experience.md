@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Research Experience
+title: Research Experience & Projects
 permalink: /research-experience/
 description: Dissertations, research internship and research projects, with links to the resulting publications.
 ---
 
 <p class="eyebrow">Research</p>
-<h1>Research Experience</h1>
+<h1>Research Experience &amp; Projects</h1>
 <p class="lede">Degree dissertations, a research internship, and the research projects behind the papers on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.</p>
 
 <h2>Dissertations</h2>

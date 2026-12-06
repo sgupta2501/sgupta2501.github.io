@@ -15,7 +15,7 @@ description: Academic and professional honors and recognitions.
     <span class="entry-date">2025</span>
   </div>
   <p class="entry-org">University Grants Commission (UGC)</p>
-  <p>Qualified UGC NET with Junior Research Fellowship in Management at the <strong>99.98</strong> percentile.</p>
+  <p>Qualified UGC NET with Junior Research Fellowship in Management at the <strong>99.98</strong> percentile. JRF is given to less than <strong>1%</strong> of applicants.</p>
 </div>
 
 <div class="entry">
@@ -40,7 +40,7 @@ description: Academic and professional honors and recognitions.
     <span class="entry-title">Winner, Bain-a-thon</span>
     <span class="entry-date">2023</span>
   </div>
-  <p class="entry-org">Bain Capability Network</p>
+  <p class="entry-org">Bain &amp; Co.</p>
   <p>Placed 1st among <strong>25+</strong> teams in the Bain-a-thon case competition.</p>
 </div>
 
@@ -49,7 +49,7 @@ description: Academic and professional honors and recognitions.
     <span class="entry-title">Pre-Placement Offer</span>
     <span class="entry-date">2023</span>
   </div>
-  <p class="entry-org">Bain Capability Network</p>
+  <p class="entry-org">Bain &amp; Co.</p>
   <p>Earned a Pre-Placement Offer, <strong>1</strong> of <strong>20</strong> out of <strong>120+</strong> interns.</p>
 </div>
 

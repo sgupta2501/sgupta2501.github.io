@@ -46,9 +46,9 @@ description: Product management experience at Hero FinCorp, plus internships at 
 
   <div class="timeline-item is-up">
     <div class="timeline-card">
-      <img src="{{ '/assets/img/logos/bain.png' | relative_url }}" class="org-badge badge-img" alt="Bain Capability Network logo">
+      <img src="{{ '/assets/img/logos/bain.png' | relative_url }}" class="org-badge badge-img" alt="Bain &amp; Co. logo">
       <span class="entry-title">Intern</span>
-      <span class="entry-org">Bain Capability Network</span>
+      <span class="entry-org">Bain &amp; Co.</span>
     </div>
     <div class="timeline-node">
       <span class="timeline-dot"></span>
@@ -101,16 +101,16 @@ description: Product management experience at Hero FinCorp, plus internships at 
     <span class="case-study-label">Funnel Re-Design &amp; Insights</span>
     <ul>
       <li>Increased site traffic <strong>10x</strong> through A/B experimentation; shipped <strong>10+</strong> UI/UX improvements that reduced bounce rate <strong>30%</strong>.</li>
-      <li>Scaled customer acquisition <strong>44%</strong> MoM via cohort modeling and channel spend optimization, cutting CAC <strong>20%</strong> on a <strong>₹15 Cr</strong> (~$1.7M) monthly budget.</li>
-      <li>Lifted ARPU <strong>14%</strong> (₹1.76L &rarr; <strong>₹2L</strong>, ~$2,000 &rarr; ~$2,300) by shipping system-driven, pre-qualified offers to eligible customers via customer profiling.</li>
+      <li>Scaled customer acquisition <strong>44%</strong> MoM via cohort modeling and channel spend optimization, cutting CAC <strong>20%</strong> on a <strong>₹15 Cr</strong> (~$1.5M) monthly budget.</li>
+      <li>Lifted ARPU <strong>14%</strong> (₹1.76L &rarr; <strong>₹2L</strong>, ~$1,760 &rarr; ~$2,000) by shipping system-driven, pre-qualified offers to eligible customers via customer profiling.</li>
       <li>Cut onboarding TAT <strong>99.8%</strong> (48 hours to 5 minutes) through pipeline re-architecture and automation, lifting conversion of high-intent customers.</li>
     </ul>
 
     <span class="case-study-label">New Product Initiatives</span>
     <ul>
       <li>Own the 0&rarr;1 build of a D2C lending app to shift toward organic customer acquisition, opening a new target group (<strong>+10%</strong> user base).</li>
-      <li>Building a new secured-lending revenue stream, targeting a <strong>₹4,300 Cr</strong> (~$490M) three-year loan-book opportunity while reducing portfolio risk.</li>
-      <li>Launched a <strong>₹20 Cr</strong> (~$2.3M) pilot for an underserved segment identified via <strong>70+</strong> interviews and market analysis, growing customer base <strong>30%</strong>.</li>
+      <li>Building a new secured-lending revenue stream, targeting a <strong>₹4,300 Cr</strong> (~$430M) three-year loan-book opportunity while reducing portfolio risk.</li>
+      <li>Launched a <strong>₹20 Cr</strong> (~$2M) pilot for an underserved segment identified via <strong>70+</strong> interviews and market analysis, growing customer base <strong>30%</strong>.</li>
       <li>Contributed to the 0&rarr;1 launch of the Hero UPI app, driving a growth roadmap targeting <strong>5x</strong> active users and <strong>12x</strong> monthly GTV.</li>
     </ul>
 
@@ -136,25 +136,25 @@ description: Product management experience at Hero FinCorp, plus internships at 
       <span class="entry-date">Apr &ndash; May 2024</span>
     </div>
     <ul>
-      <li>Mapped beauty e-commerce across Purplle, Myntra, and Nykaa, uncovering a <strong>₹220 Cr</strong> (~$25M) portfolio growth opportunity.</li>
+      <li>Mapped beauty e-commerce across Purplle, Myntra, and Nykaa, uncovering a <strong>₹220 Cr</strong> (~$22M) portfolio growth opportunity.</li>
       <li>Analyzed the shopper journey across <strong>75M</strong> monthly visits, surfacing a <strong>2x</strong> conversion opportunity via category-page optimization.</li>
-      <li>Identified a <strong>₹60 Cr</strong> (~$7M) profit pool from <strong>50+</strong> consumer interviews across <strong>3</strong> cities.</li>
+      <li>Identified a <strong>₹60 Cr</strong> (~$6M) profit pool from <strong>50+</strong> consumer interviews across <strong>3</strong> cities.</li>
     </ul>
   </div>
 
   <div class="entry">
     <div class="entry-header">
       <div class="entry-header-with-badge">
-        <img src="{{ '/assets/img/logos/bain.png' | relative_url }}" class="org-badge badge-img" alt="Bain Capability Network logo">
+        <img src="{{ '/assets/img/logos/bain.png' | relative_url }}" class="org-badge badge-img" alt="Bain &amp; Co. logo">
         <div>
           <span class="entry-title">Intern</span>
-          <span class="entry-org">Bain Capability Network</span>
+          <span class="entry-org">Bain &amp; Co.</span>
         </div>
       </div>
       <span class="entry-date">Jan &ndash; Jun 2023</span>
     </div>
     <ul>
-      <li>Contributed to a <strong>₹500+ Cr</strong> (~$57M+) portfolio across <strong>13</strong> strategy cases, mining insights across Asia-Pacific.</li>
+      <li>Contributed to a <strong>₹500+ Cr</strong> (~$50M) portfolio across <strong>13</strong> strategy cases, mining insights across Asia-Pacific.</li>
       <li>Benchmarked <strong>6</strong> healthcare cases using CAGR and market-size analysis across <strong>10</strong> global geographies.</li>
       <li>Cut MIS reporting TAT <strong>98%</strong> (24 hours to 30 minutes) via process automation.</li>
       <li>Won the Bain-a-thon (1 of <strong>4</strong> finalists from <strong>25+</strong> teams); earned a Pre-Placement Offer, <strong>1</strong> of <strong>20</strong> out of <strong>120+</strong> interns.</li>
@@ -190,7 +190,7 @@ description: Product management experience at Hero FinCorp, plus internships at 
       </div>
       <span class="entry-date">May &ndash; Aug 2021</span>
     </div>
-    <p>Research internship on computer-vision malaria screening, validated with AIIMS clinicians — details on the <a href="{{ '/research-experience/#icgeb' | relative_url }}">Research Experience</a> page.</p>
+    <p>Research internship on computer-vision malaria screening, validated with AIIMS clinicians — details on the <a href="{{ '/research-experience/#icgeb' | relative_url }}">Research Experience &amp; Projects</a> page.</p>
   </div>
 
 </div>
@@ -208,7 +208,7 @@ description: Product management experience at Hero FinCorp, plus internships at 
   <div class="case-study-grid">
     <div>
       <span class="case-study-label">Problem</span>
-      <p>High bounce and drop-off across the acquisition funnel, with acquisition spend scaling faster than quality — CAC was climbing on a <strong>₹15 Cr</strong> (~$1.7M) monthly budget.</p>
+      <p>High bounce and drop-off across the acquisition funnel, with acquisition spend scaling faster than quality — CAC was climbing on a <strong>₹15 Cr</strong> (~$1.5M) monthly budget.</p>
     </div>
     <div>
       <span class="case-study-label">Approach</span>
@@ -239,7 +239,7 @@ description: Product management experience at Hero FinCorp, plus internships at 
     </div>
     <div>
       <span class="case-study-label">Impact</span>
-      <p><strong>₹20 Cr</strong> (~$2.3M) pilot launched (customer base <strong>+30%</strong>), a new secured-lending line against a <strong>₹4,300 Cr</strong> (~$490M) three-year opportunity, and a UPI app targeting <strong>5x</strong> active users.</p>
+      <p><strong>₹20 Cr</strong> (~$2M) pilot launched (customer base <strong>+30%</strong>), a new secured-lending line against a <strong>₹4,300 Cr</strong> (~$430M) three-year opportunity, and a UPI app targeting <strong>5x</strong> active users.</p>
     </div>
   </div>
 </div>

@@ -7,7 +7,7 @@ description: Software, AI and engineering projects.
 
 <p class="eyebrow">Projects</p>
 <h1>Technical Projects</h1>
-<p class="lede">Things built — AI systems, software and coursework builds, and a few made purely out of curiosity. Research work is on the <a href="{{ '/research-experience/' | relative_url }}">Research Experience</a> page.</p>
+<p class="lede">Things built — AI systems, software and coursework builds, and a few made purely out of curiosity. Research work is on the <a href="{{ '/research-experience/' | relative_url }}">Research Experience &amp; Projects</a> page.</p>
 
 <div class="entry">
   <div class="entry-header">
@@ -174,7 +174,7 @@ description: Software, AI and engineering projects.
     <span class="entry-date">2020</span>
   </div>
   <p class="entry-org">HCL–SNU Gaming Ideathon (Hackathon) · Shiv Nadar University (SNU)</p>
-  <p>Built a Python MVP predicting wicket probabilities from live match data using a weighted function of match parameters and a Random Forest model, with a Flask front-end. The team was a <strong>National Finalist</strong> (final round of 9 from 50+ teams).</p>
+  <p>Built a Python MVP predicting wicket probabilities from live match data using a weighted function of match parameters and a Random Forest model, with a Flask front-end. The 4-member team was a <strong>National Finalist</strong> from 50+ teams.</p>
   <div class="tag-row">
     <span class="tag">Machine Learning</span>
     <span class="tag">Python</span>
