@@ -7,8 +7,9 @@ Jekyll (no extra gems, no build step needed) — ready for GitHub Pages.
 
 1. **Add your real photo.** Replace `assets/img/avatar.png` with a real image
    (e.g. `avatar.jpg`), then update the `src` in `_includes/sidebar.html`.
-2. **Add your resume PDF.** Drop your resume into `assets/cv/` and name it
-   `FMS_Samarth_Gupta_Resume.pdf` (or update the filename referenced in
+2. **Add your resume PDFs.** Drop both resumes into `assets/cv/`: the corporate
+   resume as `FMS_Samarth_Gupta_Resume.pdf` and the academic resume as
+   `Samarth_Gupta_Academic_Resume.pdf` (or update the filename referenced in
    `_includes/sidebar.html` and `contact.md`).
 3. Double check all bio/experience content across the `.md` files — everything
    was written from your resumes, but proofread names, dates, and numbers.
@@ -65,7 +66,7 @@ _includes/sidebar.html  → shared header, socials, resume button, nav
 assets/css/style.css    → all styling (design tokens at the top)
 assets/js/timeline.js   → draws the wavy connector line on Education/Experience
 assets/img/             → avatar + favicon (swap avatar.png for a real photo)
-assets/cv/               → drop your resume PDF here
+assets/cv/               → corporate + academic resume PDFs
 index.md             → About (home page)
 education.md          → Degrees, timeline layout
 publications.md       → Publications + dissertation (separate from Education)

@@ -39,7 +39,7 @@ description: Published research and dissertation work, ahead of a future PhD.
     <span class="entry-title">Massive Open Online Courses: Promoting Intercultural Communication</span>
     <span class="entry-date">2022</span>
   </div>
-  <p class="entry-org">Handbook of Research on Teaching Strategies for Culturally and Linguistically Diverse Students</p>
+  <p class="entry-org">In C. Smith &amp; G. Zhou (Eds.), <em>Handbook of Research on Teaching Strategies for Culturally and Linguistically Diverse International Students</em> &middot; IGI Global</p>
 </div>
 
 <div class="entry">

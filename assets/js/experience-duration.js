@@ -9,7 +9,7 @@
     { start: '2022-05-01', end: '2022-07-31', months: 2 },   // Dell Technologies — corrected: actually ~2mo
     { start: '2023-01-01', end: '2023-06-30' },   // Bain Capability Network
     { start: '2024-04-01', end: '2024-05-31' },   // Hindustan Unilever
-    { start: '2025-05-01', end: null }            // Hero Fincorp — null end = present
+    { start: '2025-05-01', end: null }            // Hero FinCorp — null end = present
   ];
 
   function monthsBetween(start, end) {

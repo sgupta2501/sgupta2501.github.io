@@ -2,7 +2,7 @@
 layout: default
 title: Competitions
 permalink: /competitions/
-description: National and campus case competitions across FMS Delhi and Shiv Nadar Institution of Eminence, plus internship case competitions.
+description: National and campus case competitions across FMS Delhi and Shiv Nadar University (SNU), plus internship case competitions.
 ---
 
 <p class="eyebrow">Competitions</p>
@@ -85,7 +85,7 @@ description: National and campus case competitions across FMS Delhi and Shiv Nad
 
 <div class="entry">
   <div class="entry-header">
-    <span class="entry-title">HCL–SNU Gaming Ideathon</span>
+    <span class="entry-title">HCL–SNU Gaming Ideathon (Hackathon)</span>
   </div>
   <p class="entry-org">National Finalist — Team Fantastic-9, 1/4 out of <strong>50+</strong> teams</p>
   <div class="tag-row">

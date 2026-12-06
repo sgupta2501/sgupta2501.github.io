@@ -2,7 +2,7 @@
 layout: default
 title: Leadership
 permalink: /leadership/
-description: Positions of responsibility across FMS Delhi and Shiv Nadar Institution of Eminence.
+description: Positions of responsibility across FMS Delhi and Shiv Nadar University (SNU).
 ---
 
 <p class="eyebrow">Leadership</p>
@@ -93,14 +93,14 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Institu
 <div class="entry">
   <div class="entry-header">
     <div class="entry-header-with-badge">
-      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar Institution of Eminence logo">
+      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar University (SNU) logo">
       <span class="entry-title">
         <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
         Data Science Lead, Google Developer Student Club (GDSC)
       </span>
     </div>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
   <ul>
     <li>Restructured a <strong>12</strong>-member mentor team to improve delegation, accountability, and workshop engagement.</li>
     <li>Created project opportunities for University students exploring the data science domain.</li>
@@ -111,14 +111,14 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Institu
 <div class="entry">
   <div class="entry-header">
     <div class="entry-header-with-badge">
-      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar Institution of Eminence logo">
+      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar University (SNU) logo">
       <span class="entry-title">
         <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
         Content Head, Annual Labyrinth Treasure Hunt
       </span>
     </div>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
   <ul>
     <li>Led a <strong>14</strong>-member content team for the flagship treasure-hunt event at BREEZE, the university's annual fest.</li>
     <li>Owned confidentiality and vetting of riddles, and coordinated placement, maintenance, and QR-code logistics for the event.</li>
@@ -129,14 +129,14 @@ description: Positions of responsibility across FMS Delhi and Shiv Nadar Institu
 <div class="entry">
   <div class="entry-header">
     <div class="entry-header-with-badge">
-      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar Institution of Eminence logo">
+      <img src="{{ '/assets/img/logos/snu.png' | relative_url }}" class="org-badge badge-sm badge-img" alt="Shiv Nadar University (SNU) logo">
       <span class="entry-title">
         <svg class="entry-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-        Mentor, Young Thinkers Master Class
+        Mentor, Young Thinkers Forum
       </span>
     </div>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
   <ul>
     <li>Mentored <strong>500+</strong> school students on Artificial Intelligence alongside faculty advisor Dr. Pooja Malik.</li>
   </ul>

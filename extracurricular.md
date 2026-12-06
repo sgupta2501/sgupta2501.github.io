@@ -2,22 +2,75 @@
 layout: default
 title: Extra-Curricular
 permalink: /extracurricular/
-description: Mentorship, music, workshops, and community involvement alongside academics and work.
+description: Talks, mentoring, music, sports and societies alongside academics and work.
 ---
 
 <p class="eyebrow">Extra-Curricular</p>
 <h1>Extra-Curricular</h1>
+<p class="lede">Talks and mentoring, plus music, sports and societies. Research presentations are listed under <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
+
+<h2>Talks &amp; Mentoring</h2>
 
 <div class="entry">
   <div class="entry-header">
-    <span class="entry-title">AI Mentor, Young Thinkers Masterclass</span>
+    <span class="entry-title">Career Journey — MBA &amp; Path Forward</span>
+    <span class="entry-date">May 2026</span>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
-  <p>Mentored school students on Artificial Intelligence under the Young Thinkers Masterclass forum.</p>
+  <p class="entry-org">Invited talk · B.Tech students, Shiv Nadar University (SNU)</p>
+  <p>Guest lecture on the path from engineering to an MBA and product management.</p>
   <div class="tag-row">
-    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Mentorship</span>
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Talk</span>
   </div>
 </div>
+
+<div class="entry">
+  <div class="entry-header">
+    <span class="entry-title">Power Query: Applications</span>
+    <span class="entry-date">2023</span>
+  </div>
+  <p class="entry-org">Bain &amp; Co. · Healthcare Centre of Excellence (CoE)</p>
+  <p>Delivered a knowledge-transfer session on Power Query to the CoE team.</p>
+  <div class="tag-row">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Talk</span>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <span class="entry-title">Introduction to Machine Learning</span>
+    <span class="entry-date">2022</span>
+  </div>
+  <p class="entry-org">Mentor · 4-day workshop · Shiv Nadar University (SNU)</p>
+  <p>Mentored a 4-day introductory machine learning workshop for <strong>85+</strong> university participants.</p>
+  <div class="tag-row">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Mentoring</span>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <span class="entry-title">Machine Learning &amp; AI</span>
+    <span class="entry-date">2021</span>
+  </div>
+  <p class="entry-org">Young Thinkers Forum · Shiv Nadar University (SNU)</p>
+  <p>Mentored <strong>500+</strong> school students on artificial intelligence.</p>
+  <div class="tag-row">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Mentoring</span>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <span class="entry-title">Introduction to LaTeX</span>
+  </div>
+  <p class="entry-org">IEEE Student Chapter · Shiv Nadar University (SNU)</p>
+  <p>Knowledge session on LaTeX for the IEEE Student Chapter.</p>
+  <div class="tag-row">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Talk</span>
+  </div>
+</div>
+
+<h2>Activities</h2>
 
 <div class="entry">
   <div class="entry-header">
@@ -38,47 +91,10 @@ description: Mentorship, music, workshops, and community involvement alongside a
   </div>
   <ul>
     <li>Founding Member &amp; Guitarist, No Strings Attached &middot; FMS Delhi.</li>
-    <li>Guitarist, SNUphoria (Music Society) &middot; Shiv Nadar Institution of Eminence.</li>
+    <li>Guitarist, SNUphoria (Music Society) &middot; Shiv Nadar University (SNU).</li>
   </ul>
   <div class="tag-row">
     <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Music</span>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-title">Workshops &amp; Knowledge Sessions Organized</span>
-  </div>
-  <ul>
-    <li>Introduction to ML workshop — <strong>85+</strong> university participants.</li>
-    <li>LaTeX knowledge session for the IEEE Student Chapter, SNIoE.</li>
-  </ul>
-  <div class="tag-row">
-    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>Workshop</span>
-  </div>
-</div>
-
-<h2>Invited Talks</h2>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-title">Conference Presentation on MOOCs</span>
-    <span class="entry-date">2019</span>
-  </div>
-  <p class="entry-org">International Communication and Community Development Conference, Okayama, Japan</p>
-  <div class="tag-row">
-    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Speaking</span>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-title">Career Journey, MBA &amp; Path Forward</span>
-    <span class="entry-date">May 2026</span>
-  </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
-  <div class="tag-row">
-    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Speaking</span>
   </div>
 </div>
 

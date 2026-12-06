@@ -7,7 +7,7 @@ description: Get in touch with Samarth Gupta - email, LinkedIn, GitHub, Google S
 
 <p class="eyebrow">Contact</p>
 <h1>Let's Connect</h1>
-<p class="lede">Resume, LinkedIn, GitHub, Google Scholar, or just an email — whichever's easiest.</p>
+<p class="lede">Corporate or academic resume, LinkedIn, GitHub, Google Scholar, or just an email — whichever's easiest.</p>
 
 <div class="contact-grid">
 
@@ -77,8 +77,14 @@ description: Get in touch with Samarth Gupta - email, LinkedIn, GitHub, Google S
 
     <a class="contact-card" href="{{ '/assets/cv/FMS_Samarth_Gupta_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">
       <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
-      <span class="contact-card-title">Resume</span>
-      <span class="contact-card-sub">PDF download</span>
+      <span class="contact-card-title">Corporate Resume</span>
+      <span class="contact-card-sub">Product &amp; industry roles (PDF)</span>
+    </a>
+
+    <a class="contact-card" href="{{ '/assets/cv/Samarth_Gupta_Academic_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">
+      <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+      <span class="contact-card-title">Academic Resume</span>
+      <span class="contact-card-sub">Research, publications &amp; PhD applications (PDF)</span>
     </a>
 
   </div>

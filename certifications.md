@@ -16,7 +16,7 @@ description: Recent certifications, plus product, analytics, and AI/tooling skil
   <div class="entry-header">
     <span class="entry-title">Building Customized LLMs with OpenAI</span>
   </div>
-  <p class="entry-org">Columbia University</p>
+  <p class="entry-org">Columbia+ (Columbia University)</p>
   <p class="detail-note">Credential ID 183437221</p>
   <!-- <div class="paper-links"><a class="paper-link" href="YOUR_CREDENTIAL_URL" target="_blank" rel="noopener">View credential</a></div> -->
 </div>
@@ -25,7 +25,7 @@ description: Recent certifications, plus product, analytics, and AI/tooling skil
   <div class="entry-header">
     <span class="entry-title">Prompt Engineering &amp; Programming with OpenAI</span>
   </div>
-  <p class="entry-org">Columbia University</p>
+  <p class="entry-org">Columbia+ (Columbia University)</p>
   <p class="detail-note">Credential ID 183435682</p>
   <!-- <div class="paper-links"><a class="paper-link" href="YOUR_CREDENTIAL_URL" target="_blank" rel="noopener">View credential</a></div> -->
 </div>
@@ -75,10 +75,9 @@ description: Recent certifications, plus product, analytics, and AI/tooling skil
 
 <div class="entry">
   <div class="entry-header">
-    <span class="entry-title">NET + JRF in Management</span>
+    <span class="entry-title">Fundamentals of Music Theory</span>
   </div>
-  <p class="entry-org">University Grants Commission (UGC)</p>
-  <p>99.98 percentile</p>
+  <p class="entry-org">University of Edinburgh (Coursera)</p>
 </div>
 
 <div class="entry">

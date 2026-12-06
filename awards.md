@@ -11,6 +11,23 @@ description: Academic and professional honors and recognitions.
 
 <div class="entry">
   <div class="entry-header">
+    <span class="entry-title">Junior Research Fellowship (JRF) &amp; NET in Management</span>
+    <span class="entry-date">2025</span>
+  </div>
+  <p class="entry-org">University Grants Commission (UGC)</p>
+  <p>Qualified UGC NET with Junior Research Fellowship in Management at the <strong>99.98</strong> percentile.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <span class="entry-title">Common Admission Test (CAT) — Verbal Ability &amp; Reading Comprehension</span>
+  </div>
+  <p class="entry-org">Indian Institutes of Management</p>
+  <p>Scored in the <strong>99.78</strong> percentile in the Verbal Ability &amp; Reading Comprehension section.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
     <span class="entry-title">MBA with Distinction</span>
     <span class="entry-date">2025</span>
   </div>
@@ -50,17 +67,17 @@ description: Academic and professional honors and recognitions.
     <span class="entry-title">Rank 3rd of 105, Computer Science</span>
     <span class="entry-date">2023</span>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
   <p><strong>9.13</strong>/10 CGPA — ranked <strong>3rd</strong> of <strong>105</strong> in Computer Science, <strong>6th</strong> of <strong>254</strong> across the School of Engineering.</p>
 </div>
 
 <div class="entry">
   <div class="entry-header">
-    <span class="entry-title">100% Merit Scholarship</span>
+    <span class="entry-title">Merit Scholarship</span>
     <span class="entry-date">2019 – 2023</span>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
-  <p>Full merit scholarship for all four years of the B.Tech program.</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
+  <p>Merit scholarship throughout the B.Tech: <strong>100%</strong> tuition fee waiver in 2019–20, 2021–22 and 2022–23, and <strong>90%</strong> in 2020–21.</p>
 </div>
 
 <div class="entry">
@@ -68,6 +85,6 @@ description: Academic and professional honors and recognitions.
     <span class="entry-title">Dean's List</span>
     <span class="entry-date">2021 – 2022</span>
   </div>
-  <p class="entry-org">Shiv Nadar Institution of Eminence</p>
+  <p class="entry-org">Shiv Nadar University (SNU)</p>
   <p>Dean's List across Spring 2021, Monsoon 2021, and Spring 2022.</p>
 </div>

@@ -15,23 +15,29 @@
   </div>
 
   <div class="sidebar-icons">
-    <a class="resume-btn" href="{{ '/assets/cv/FMS_Samarth_Gupta_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">
-      Resume
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+    <span class="resume-label">Resume</span>
+    <a class="resume-btn" href="{{ '/assets/cv/FMS_Samarth_Gupta_Resume.pdf' | relative_url }}" target="_blank" rel="noopener" title="Corporate Resume (PDF)" aria-label="Corporate Resume (PDF)">
+      Corporate
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+    </a>
+    <a class="resume-btn" href="{{ '/assets/cv/Samarth_Gupta_Academic_Resume.pdf' | relative_url }}" target="_blank" rel="noopener" title="Academic Resume (PDF)" aria-label="Academic Resume (PDF)">
+      Academic
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
     </a>
   </div>
 
   <nav class="sidebar-nav" aria-label="Primary">
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>About</a>
     <a href="{{ '/education/' | relative_url }}"{% if page.url contains 'education' %} class="active"{% endif %}>Education</a>
-    <a href="{{ '/experience/' | relative_url }}"{% if page.url contains 'experience' %} class="active"{% endif %}>Work Experience</a>
-    {% if page.url contains 'experience' %}
+    <a href="{{ '/experience/' | relative_url }}"{% if page.url == '/experience/' %} class="active"{% endif %}>Work Experience</a>
+    {% if page.url == '/experience/' %}
     <a href="{{ '/experience/#pm-case-studies' | relative_url }}" class="sub-link">Case Studies</a>
     {% endif %}
-    <a href="{{ '/projects/' | relative_url }}"{% if page.url contains 'projects' %} class="active"{% endif %}>Projects</a>
+    <a href="{{ '/research-experience/' | relative_url }}"{% if page.url contains 'research-experience' %} class="active"{% endif %}>Research Experience</a>
+    <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} class="active"{% endif %}>Technical Projects</a>
+    <a href="{{ '/publications/' | relative_url }}"{% if page.url contains 'publications' %} class="active"{% endif %}>Publications</a>
     <a href="{{ '/competitions/' | relative_url }}"{% if page.url contains 'competitions' %} class="active"{% endif %}>Competitions</a>
     <a href="{{ '/certifications/' | relative_url }}"{% if page.url contains 'certifications' %} class="active"{% endif %}>Skills &amp; Certifications</a>
-    <a href="{{ '/publications/' | relative_url }}"{% if page.url contains 'publications' %} class="active"{% endif %}>Publications</a>
     <a href="{{ '/extracurricular/' | relative_url }}"{% if page.url contains 'extracurricular' %} class="active"{% endif %}>Extra-Curricular</a>
     <a href="{{ '/leadership/' | relative_url }}"{% if page.url contains 'leadership' %} class="active"{% endif %}>Leadership</a>
     <a href="{{ '/awards/' | relative_url }}"{% if page.url contains 'awards' %} class="active"{% endif %}>Awards</a>
